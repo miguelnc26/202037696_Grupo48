@@ -5,7 +5,7 @@
 | Rol | Nombre | Usuario GitHub |
 |---|---|---|
 | Líder de Integración | Eduin Miguel Núñez | @miguelnc26 |
-| Auditor PEP 8 | [Nombre del compañero] | @[usuario] |
+| Auditor PEP 8 | Diego Mauricio Pérez Castaño | @mauropc16 |
 | Redactor Técnico | [Nombre del compañero] | @[usuario] |
 | Revisor de Calidad | [Nombre del compañero] | @[usuario] |
 
