@@ -6,7 +6,7 @@
 |---|---|---|
 | Líder de Integración | Eduin Miguel Núñez | @miguelnc26 |
 | Auditor PEP 8 | Diego Mauricio Pérez Castaño | @mauropc16 |
-| Redactor Técnico | [Nombre del compañero] | @[usuario] |
+| Redactor Técnico | Juan Jose Rosero | @JuanJoRosero |
 | Revisor de Calidad | [Nombre del compañero] | @[usuario] |
 
 ### Descripción
