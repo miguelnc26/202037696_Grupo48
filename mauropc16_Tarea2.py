@@ -1,25 +1,21 @@
-# ESCENARIO 2: Código Auditado y Refactorizado
-# Diego Mauricio Pérez Castaño
+# Escenario 2: Codigo auditado y refactorizado
+# Diego Mauricio Perez Castano
 
-presion = 5.0 # inicializar Variable
+presion = 5.0  # Inicializar variable de presion
 
 for lectura in range(10):
-    print(f"\nLa Presión Actual es: {presion:.1f} Bar")
-
-    if presion >= 6.0:   
-        print("CRÍTICO: Ruptura inminente. Abortar.")
+    print(f"\nLa presion actual es: {presion:.1f} bar")
+    if presion >= 6.0:
+        print("CRITICO: Ruptura inminente. Abortar.")
         break
-
     elif presion < 2.0:
-        print("Acción: Inyectando presión a la red")
+        print("Accion: Inyectando presion a la red")
         presion += 0.5
-
-    elif presion >= 2.0 and presion <= 4.5:
-        print("Acción: Flujo nominal estabilizado")
+    elif presion <= 4.5:
+        print("Accion: Flujo nominal estabilizado")
         presion += 0.1
-        
     else:
-        print("Acción: Purga de emergencia abierta")
+        print("Accion: Purga de emergencia abierta")
         presion -= 0.8
 
-print("\nFINALIZÓ EL CICLO DE MONITOREO ")
+print("\nFINALIZO EL CICLO DE MONITOREO ")
